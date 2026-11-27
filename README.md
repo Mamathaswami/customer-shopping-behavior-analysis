@@ -63,7 +63,7 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 | [sql/customer_behavior_sql_queries.sql](sql/customer_behavior_sql_queries.sql) | 10 SQL queries for business analysis |
 | [data/customer_shopping_behavior.csv](data/customer_shopping_behavior.csv) | Dataset |
 | [dashboard/Customer_Behaviour_Dashboard.pdf](dashboard/Customer_Behaviour_Dashboard.pdf) | Power BI dashboard export |
-| [reports/Business Problem Document.pdf](reports/Business%20Problem%20Document.pdf) | Business problem statement |
+| [reports/Business Problem Document.pdf](reports/Business%20Problem%20%20Document.pdf) | Business problem statement |
 | [reports/Customer Shopping Behavior Analysis.pdf](reports/Customer%20Shopping%20Behavior%20Analysis.pdf) | Project report |
 ## How to Run
 1. Run the notebook in `notebooks/` to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials and never commit your password.
