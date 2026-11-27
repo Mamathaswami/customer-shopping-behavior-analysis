@@ -2,7 +2,9 @@
 
 End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and Power BI**, built to answer one business question: *how can a retailer use shopping data to identify trends, improve customer engagement, and optimize marketing and product strategy?*
 
-[View the Customer Behaviour Dashboard (PDF)](Customer_Behaviour_Dashboard.pdf)
+![Customer Behaviour Dashboard](dashboard/dashboard.png)
+
+[View the Customer Behaviour Dashboard (PDF)](dashboard/Customer_Behaviour_Dashboard.pdf)
 
 ## Project Overview
 - **Dataset:** 3,900 transactions, 18 columns, sourced from [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI/blob/main/customer_shopping_behavior.csv)
@@ -44,19 +46,29 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 - **Product positioning:** feature top-rated and best-selling items in campaigns.
 - **Targeted marketing:** focus on high-revenue age groups and express-shipping users.
 
+## Repository Structure
+```
+├── dashboard/   # dashboard screenshot and PDF export
+├── data/        # dataset (CSV)
+├── notebooks/   # Python notebook
+├── reports/     # project report and business problem document
+├── sql/         # SQL queries
+└── README.md
+```
+
 ## Files in this Repository
 | File | Description |
 |---|---|
-| [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb) | Python notebook: data cleaning and feature engineering |
-| [customer_behavior_sql_queries.sql](customer_behavior_sql_queries.sql) | 10 SQL queries for business analysis |
-| [customer_shopping_behavior.csv](customer_shopping_behavior.csv) | Dataset |
-| [Customer_Behaviour_Dashboard.pdf](Customer_Behaviour_Dashboard.pdf) | Power BI dashboard export |
-| [Customer Shopping Behavior Analysis.pdf](Customer%20Shopping%20Behavior%20Analysis.pdf) | Project report |
-| [Business Problem Document.pdf](Business%20Problem%20Document.pdf) | Business problem statement |
+| [notebooks/Customer_Shopping_Behavior_Analysis.ipynb](notebooks/Customer_Shopping_Behavior_Analysis.ipynb) | Python notebook: data cleaning and feature engineering |
+| [sql/customer_behavior_sql_queries.sql](sql/customer_behavior_sql_queries.sql) | 10 SQL queries for business analysis |
+| [data/customer_shopping_behavior.csv](data/customer_shopping_behavior.csv) | Dataset |
+| [dashboard/Customer_Behaviour_Dashboard.pdf](dashboard/Customer_Behaviour_Dashboard.pdf) | Power BI dashboard export |
+| [reports/Customer Shopping Behavior Analysis.pdf](reports/Customer%20Shopping%20Behavior%20Analysis.pdf) | Project report |
+| [reports/Business Problem Document.pdf](reports/Business%20Problem%20Document.pdf) | Business problem statement |
 
 ## How to Run
-1. Run the notebook to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials and never commit your password.
-2. Run the queries in `customer_behavior_sql_queries.sql`.
+1. Run the notebook in `notebooks/` to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials and never commit your password.
+2. Run the queries in `sql/customer_behavior_sql_queries.sql`.
 3. Connect Power BI Desktop to the PostgreSQL database to rebuild the dashboard.
 
 ## Credits
