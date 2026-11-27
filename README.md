@@ -2,7 +2,7 @@
 
 End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and Power BI**, built to answer one business question: *how can a retailer use shopping data to identify trends, improve customer engagement, and optimize marketing and product strategy?*
 
-![Customer Behaviour Dashboard(pdf)](Customer_Behaviour_Dashboard.pdf)
+[Customer Behaviour Dashboard(pdf)](Customer_Behaviour_Dashboard.pdf)
 
 ## Project Overview
 - **Dataset:** 3,900 transactions, 18 columns, sourced from [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI/blob/main/customer_shopping_behavior.csv)
