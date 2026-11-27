@@ -2,10 +2,10 @@
 
 End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and Power BI**, built to answer one business question: *how can a retailer use shopping data to identify trends, improve customer engagement, and optimize marketing and product strategy?*
 
-![Dashboard](dashboard.png)
+![Customer Behaviour Dashboard](dashboard/dashboard.png)
 
 ## Project Overview
-- **Dataset:** 3,900 transactions, 18 columns ([source: add Kaggle/other link])
+- **Dataset:** 3,900 transactions, 18 columns, sourced from [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI/blob/main/customer_shopping_behavior.csv)
 - **Covers:** demographics, product and category, purchase amount, season, discounts, previous purchases, review rating, shipping type, subscription status
 - **Deliverables:** cleaned dataset, SQL analysis, interactive Power BI dashboard, project report
 
@@ -46,7 +46,7 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 
 ## Repository Structure
 ```
-├── data/            # raw and cleaned dataset
+├── data/            # customer_shopping_behavior.csv (raw and cleaned)
 ├── notebooks/       # Customer_Shopping_Behavior_Analysis.ipynb
 ├── sql/             # customer_behavior_sql_queries.sql
 ├── dashboard/       # .pbix file, dashboard.png, Customer_Behaviour_Dashboard.pdf
@@ -55,9 +55,15 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 ```
 
 ## How to Run
-1. Run the notebook to clean the data and load it into PostgreSQL (table: `customer`).
+1. Run the notebook to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials, and never commit your password.
 2. Run the queries in `sql/customer_behavior_sql_queries.sql`.
 3. Open the `.pbix` file in Power BI Desktop and update the PostgreSQL connection (server and database) if needed.
+
+## Acknowledgements
+- **Dataset and project reference:** [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
+- **Tutorial:** [video title](paste-youtube-link-here) by [channel name]
+
+This project follows the approach from the tutorial above. [Add one line on what you did yourself, e.g. "I wrote the insights and recommendations in my own words and extended the dashboard with ..."]
 
 ## Author
 **Swami Mamatha**
