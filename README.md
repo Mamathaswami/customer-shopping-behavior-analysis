@@ -59,8 +59,6 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 2. Run the queries in `sql/customer_behavior_sql_queries.sql`.
 3. Open the `.pbix` file in Power BI Desktop and update the PostgreSQL connection (server and database) if needed.
 
-## Acknowledgements
-- **Dataset and project reference:** [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
 
 
 
