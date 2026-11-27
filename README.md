@@ -63,8 +63,6 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 - **Dataset and project reference:** [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
 
 
-This project follows the approach from the tutorial above. [Add one line on what you did yourself, e.g. "I wrote the insights and recommendations in my own words and extended the dashboard with ..."]
 
-## Author
 **Swami Mamatha**
 [LinkedIn](https://linkedin.com/in/swami-mamatha-30505428b) · [GitHub](https://github.com/Mamathaswami)
