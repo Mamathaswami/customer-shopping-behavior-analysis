@@ -2,7 +2,7 @@
 
 End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and Power BI**, built to answer one business question: *how can a retailer use shopping data to identify trends, improve customer engagement, and optimize marketing and product strategy?*
 
-[View The Customer Behaviour Dashboard(pdf)](Customer_Behaviour_Dashboard.pdf)
+[View the Customer Behaviour Dashboard (PDF)](Customer_Behaviour_Dashboard.pdf)
 
 ## Project Overview
 - **Dataset:** 3,900 transactions, 18 columns, sourced from [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI/blob/main/customer_shopping_behavior.csv)
@@ -40,27 +40,28 @@ End-to-end analysis of customer shopping behavior using **Python, PostgreSQL and
 ## Business Recommendations
 - **Boost subscriptions:** add exclusive benefits for subscribers, since most repeat buyers haven't joined.
 - **Reward loyalty:** run loyalty programs that keep repeat buyers engaged.
-- **Review discount policy:** balance sales boosts with margin control, especially on products that are heavily discounted.
+- **Review discount policy:** balance sales boosts with margin control, especially on heavily discounted products.
 - **Product positioning:** feature top-rated and best-selling items in campaigns.
 - **Targeted marketing:** focus on high-revenue age groups and express-shipping users.
 
-## Repository Structure
-```
-├── data/            # customer_shopping_behavior.csv (raw and cleaned)
-├── notebooks/       # Customer_Shopping_Behavior_Analysis.ipynb
-├── sql/             # customer_behavior_sql_queries.sql
-├── dashboard/       # .pbix file, dashboard.png, Customer_Behaviour_Dashboard.pdf
-├── reports/         # project report, business problem document
-└── README.md
-```
+## Files in this Repository
+| File | Description |
+|---|---|
+| [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb) | Python notebook: data cleaning and feature engineering |
+| [customer_behavior_sql_queries.sql](customer_behavior_sql_queries.sql) | 10 SQL queries for business analysis |
+| [customer_shopping_behavior.csv](customer_shopping_behavior.csv) | Dataset |
+| [Customer_Behaviour_Dashboard.pdf](Customer_Behaviour_Dashboard.pdf) | Power BI dashboard export |
+| [Customer Shopping Behavior Analysis.pdf](Customer%20Shopping%20Behavior%20Analysis.pdf) | Project report |
+| [Business Problem Document.pdf](Business%20Problem%20Document.pdf) | Business problem statement |
 
 ## How to Run
-1. Run the notebook to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials, and never commit your password.
-2. Run the queries in `sql/customer_behavior_sql_queries.sql`.
-3. Open the `.pbix` file in Power BI Desktop and update the PostgreSQL connection (server and database) if needed.
+1. Run the notebook to clean the data and load it into PostgreSQL (table: `customer`). Add your own database credentials and never commit your password.
+2. Run the queries in `customer_behavior_sql_queries.sql`.
+3. Connect Power BI Desktop to the PostgreSQL database to rebuild the dashboard.
 
+## Credits
+Dataset and project reference: [amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
 
-
-
+## Author
 **Swami Mamatha**
 [LinkedIn](https://linkedin.com/in/swami-mamatha-30505428b) · [GitHub](https://github.com/Mamathaswami)
